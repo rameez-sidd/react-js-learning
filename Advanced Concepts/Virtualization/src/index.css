@@ -1,0 +1,36 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  background-color: red;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+}
+
+h2{
+  background-color: yellow;
+}
+main{
+  background-color: white;
+  height: 500px;
+  padding: 8px
+  ;
+}
+.list-container{
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.list-item{
+  background: violet;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid black;
+;
+}

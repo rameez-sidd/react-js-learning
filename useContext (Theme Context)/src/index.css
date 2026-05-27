@@ -1,0 +1,33 @@
+.panel-design{
+  height: 300px;
+  width: 600px;
+  padding: 10px;
+}
+button{
+  outline: none;
+  border: none;
+}
+.panel-light{
+  background-color: gainsboro;
+  color: black;
+}
+
+.panel-dark{
+  background-color: rgb(9, 10, 13);
+  color: white;
+}
+.button-design{
+  padding: 4px 12px;
+  border-radius: 10px;
+}
+.button-light{
+  background-color: rgb(53, 53, 132);
+  color: white;
+  border: 1px solid black;
+}
+
+.button-dark{
+  background-color: rgb(34, 34, 40);
+  color: white;
+  border: 1px solid white;
+}
